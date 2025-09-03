@@ -1,7 +1,7 @@
 
 
 # Introduction 
-I am a 20 year old cybersecurity studen looking for new opportunities. 
+I am a 21 year old cybersecurity student looking for new opportunities. 
 # Socials 
 - Discord: CyberCosmos
 - Email: ajay@cosmosportfolio.com
