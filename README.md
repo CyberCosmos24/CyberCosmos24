@@ -15,6 +15,7 @@
   <img alt="Shodan" src="https://img.shields.io/badge/Shodan-282a35?style=for-the-badge&logoColor=white&labelColor=0F58FF" />
   <img alt="Networking" src="https://img.shields.io/badge/Networking-282a35?style=for-the-badge&logo=cisco&logoColor=white&labelColor=0F58FF" />
 </p>
+
 ## Stats
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=CyberCosmos24&show_icons=true&theme=github_dark" alt="GitHub stats" height="170" />
