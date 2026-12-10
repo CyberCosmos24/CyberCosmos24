@@ -5,7 +5,7 @@
 # Socials 
 - Discord: CyberCosmos
 - Email: ajay@cosmosportfolio.com
-## Tools I use
+## Tools and Stats
 <p>
   <img alt="Python" src="https://img.shields.io/badge/Python-282a35?style=for-the-badge&logo=python&logoColor=white&labelColor=0F58FF" />
   <img alt="Bash" src="https://img.shields.io/badge/Bash-282a35?style=for-the-badge&logo=gnubash&logoColor=white&labelColor=0F58FF" />
